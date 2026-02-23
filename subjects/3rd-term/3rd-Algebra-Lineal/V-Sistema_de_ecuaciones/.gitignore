@@ -1,0 +1,42 @@
+
+# IGNORAR VENV (mi entorno y los posibles)
+.venv/
+# Ingorara el entorno que cree el que lo haga con este nombre
+.venv/
+# variacion clasica por si le ponen este nombre
+venv/
+
+# PYTHON CACHE
+# Cada vez que se ejecuta un .py se generan versiones compliladas para acelerar las siguientes ejecuciones
+# Cada que se ejecuta algo genera un:
+# __pycache__/ejemplo.cpython-312.pyc
+# Entonces se ignoran todos los .pyc
+# NO DEBEN SUBIRSE A NINGUN REPO JAMAS
+__pycache__/
+*.pyc
+
+# VS CODE
+# Aqui se guardan 
+# - Extenciones
+# - Config locales
+# - Preferencias locales
+# - Rutas del intérprete 
+# Estas son config locales no del proyecto, por eso no se deben subir
+.vscode/
+
+# ARCHIVOS TEMPORALES
+# Evita que se suban:
+# - Logs de pruebas
+# - Archivos temporales de editores
+# - Archivos que se crean al hacer cambios temporales
+# No son parte del código, por eso se ignoran
+*.log
+*.tmp
+*~
+
+# ARCHIVOS DE SISTEMA OPERATIVO
+# Aparece por macOS
+.DS_Store
+# Aparece por Windows
+# NUNCA DEBEN SUBIRSE A GIT
+Thumbs.db

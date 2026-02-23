@@ -1,0 +1,4 @@
+jupyterlab
+numpy
+install jupyterlab
+install numby
